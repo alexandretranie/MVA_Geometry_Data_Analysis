@@ -1,0 +1,21 @@
+[project]
+name = "gda-optimal-steps"
+version = "0.1.0"
+description = "Expériences avec la librairie optimal_steps (Bigo-Balland, Boeken, Feydy, MICCAI 2026)"
+requires-python = ">=3.12"
+dependencies = [
+    "optimal-steps-registration",
+    "numpy",
+    "scipy",
+    "pyvista",
+    "matplotlib",
+    "plotly",
+    "nbformat",
+    "ipykernel",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+optimal-steps-registration = { git = "https://github.com/scikit-shapes/scikit-shapes.git", branch = "optimal-steps-miccai", subdirectory = "optimal-steps" }
